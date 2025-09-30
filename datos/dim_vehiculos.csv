@@ -1,0 +1,9 @@
+Vehiculo_ID,Placa,Tipo_Vehiculo,Consumo_Esperado_KM (Lt/Km)
+V001,GTR 8325,Camioneta,0.125
+V002,CUP 9876,Camioneta,0.120
+V003,M004,Moto,0.040
+V004,M005,Moto,0.035
+V005,SEC 1010,Camioneta,0.130
+V006,PAT 2020,Camioneta,0.115
+V007,M006,Moto,0.038
+V008,M007,Moto,0.045

@@ -1,0 +1,12 @@
+Guardia_ID,Nombre_Guardia,Puesto_Base,Supervisor_ID
+G205,Juan Pérez,C101,S004
+G210,María López,C102,S005
+G215,José Ramos,C101,S004
+S004,Supervisor Soto,Supervisor,
+S005,Supervisor Gómez,Supervisor,
+G220,Andrea Castro,C103,S006
+G225,Carlos Rivas,C105,S004
+G230,Elena Tovar,C106,S005
+G235,Marcos Gil,C101,S006
+G240,Sofía Díaz,C108,S004
+S006,Supervisor Flores,Supervisor,

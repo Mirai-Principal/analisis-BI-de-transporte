@@ -1,0 +1,9 @@
+Cliente_ID,Nombre_Cliente,Ubicacion,Tiempo_Estandar_Supervision (min)
+C101,"Cliente Alpha (24/7)",Guayaquil,10
+C102,"Cliente Beta (Bodega)",Quito,15
+C103,"Cliente Gamma (Banco)",Guayaquil,10
+C104,"Cliente Delta",Manta,20
+C105,"Cliente Epsilon (Planta)",Durán,30
+C106,"Cliente Zeta (Retail)",Guayaquil,10
+C107,"Cliente Eta",Portoviejo,15
+C108,"Cliente Theta",Cuenca,20
